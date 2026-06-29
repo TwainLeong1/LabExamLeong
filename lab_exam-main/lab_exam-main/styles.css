@@ -1,0 +1,141 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Segoe UI", sans-serif;
+}
+
+body {
+    min-height: 100vh;
+    background: linear-gradient(135deg, #3c2c8b, #263847);
+    display: flex;
+    justify-content: center;
+    padding: 40px 20px;
+    color: white;
+}
+
+.container {
+    width: 100%;
+    max-width: 900px;
+}
+
+/* HEADER */
+h1 {
+    font-size: 32px;
+    margin-bottom: 5px;
+}
+
+.subtitle {
+    color: #b5c7ff;
+    margin-bottom: 30px;
+}
+
+/* CARD STYLE */
+.card {
+    background: rgba(255, 255, 255, 0.05);
+    backdrop-filter: blur(15px);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    border-radius: 0%;
+    padding: 20px;
+    margin-bottom: 25px;
+}
+
+/* SECTION TITLE */
+.section-title {
+    font-weight: 600;
+    margin-bottom: 20px;
+    letter-spacing: 1px;
+    color: #cfd8ff;
+}
+
+/* GRID INPUT LAYOUT */
+.input-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+}
+
+.form-group {
+    display: flex;
+    flex-direction: column;
+}
+
+label {
+    margin-bottom: 6px;
+    font-size: 14px;
+    color: #cfd8ff;
+}
+
+input {
+    padding: 12px;
+    border-radius: 12px;
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    background: rgba(0, 0, 0, 0.4);
+    color: white;
+    outline: none;
+    transition: 0.3s;
+}
+
+input:focus {
+    border-color: #7c6cff;
+    box-shadow: 0 0 0 2px rgba(124, 108, 255, 0.3);
+}
+
+/* BUTTONS */
+.buttons {
+    margin-top: 20px;
+    display: flex;
+    gap: 15px;
+}
+
+button {
+    padding: 10px 20px;
+    border-radius: 12px;
+    border: none;
+    cursor: pointer;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+.encrypt-btn {
+    background: linear-gradient(135deg, #7c6cff, #5a4dff);
+    color: white;
+}
+
+.encrypt-btn:hover {
+    transform: translateY(-2px);
+}
+
+.decrypt-btn {
+    background: linear-gradient(135deg, #00c6ff, #0072ff);
+    color: white;
+}
+
+.clear-btn {
+    background: rgba(255,255,255,0.1);
+    color: white;
+}
+
+.clear-btn:hover {
+    background: rgba(255,255,255,0.2);
+}
+
+/* OUTPUT BOX */
+.output-box {
+    background: rgba(0, 0, 0, 0.4);
+    padding: 15px;
+    border-radius: 14px;
+    margin-top: 10px;
+    border: 1px solid rgba(255,255,255,0.1);
+    word-wrap: break-word;
+    min-height: 60px;
+}
+
+.testing-tip {
+    margin-top: 20px;
+    padding: 15px;
+    border-radius: 14px;
+    border: 1px dashed rgba(255,255,255,0.2);
+    color: #b5c7ff;
+    font-size: 14px;
+}
